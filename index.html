@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Klatrax Lab</title>
-<meta name="description" content="Klatrax Lab: bilim meraklıları için video ve küçük projeler.">
+<meta name="description" content="Klatrax Lab: science videos and small projects for the curious.">
 <meta name="theme-color" content="#141414">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="stylesheet" href="assets/stil.css">
@@ -13,41 +13,40 @@
 <header class="ust">
   <div class="sarmal">
     <a class="marka" href="./"><img src="assets/favicon.png" alt="" width="36" height="36">Klatrax <span>Lab</span></a>
-    <nav><a href="#projeler">Projeler</a><a href="gizlilik.html">Gizlilik</a></nav>
+    <nav><a href="#projeler">Projects</a><a href="gizlilik.html">Privacy</a></nav>
   </div>
 </header>
 <main class="sarmal">
   <section class="kahraman">
-    <img src="assets/maskot.png" alt="Klatrax Lab maskotu Fenn" width="180" height="180">
+    <img src="assets/maskot.png" alt="Fenn, the Klatrax Lab fox mascot" width="180" height="180">
     <div>
       <h1>Klatrax <em>Lab</em></h1>
-      <p>Tilki maskotu ile kendi sesimle bilimsel gerçekleri izleyenlere aktarmayı amaçlayan biriyim. Editler, görseller ve ses tamamen bana aittir.</p>
-      <p><a href="https://www.youtube.com/@klatraxlab">YouTube'da Klatrax Lab</a> · Bu sitede kanalın küçük proje ve araçları yayınlanır.</p>
+      <p>Science starts with curiosity. I share scientific facts with my own voice, together with Fenn, our fox mascot. The editing, visuals and voice are all mine.</p>
+      <p><a href="https://www.youtube.com/@klatraxlab">Klatrax Lab on YouTube</a> · This site hosts the channel's small projects and tools.</p>
     </div>
   </section>
 
   <section id="projeler">
-    <h2>Projeler</h2>
+    <h2>Projects</h2>
     <ul class="proje" id="liste"></ul>
-    <noscript><p class="soluk">Proje listesini görmek için JavaScript gerekir. Şimdilik: Yakında.</p></noscript>
+    <noscript><p class="soluk">JavaScript is needed to see the project list. For now: coming soon.</p></noscript>
   </section>
 
   <section>
-    <h2>Klatrax Lab Yükleyici</h2>
-    <p>Klatrax Lab Yükleyici, kanal sahibinin kendi YouTube kanalına video yüklemek ve kendi kanal/video istatistiklerini okumak için kullandığı kişisel bir araçtır. Herkese açık bir hizmet değildir; yalnızca sahibinin bilgisayarında çalışır. Ayrıntılar için <a href="gizlilik.html">Gizlilik Politikası</a>.</p>
-    <p class="soluk">Klatrax Lab Yükleyici is a personal tool used by the channel owner to upload videos to their own YouTube channel and read their own channel statistics. See the <a href="gizlilik.html#english">Privacy Policy</a>.</p>
+    <h2>Klatrax Lab Uploader</h2>
+    <p>Klatrax Lab Uploader (app name: Klatrax Lab Yükleyici) is a personal tool the channel owner uses to upload videos to their own YouTube channel and read their own channel and video statistics. It is not a public service and runs only on the owner's computer. See the <a href="gizlilik.html">Privacy Policy</a> for details.</p>
   </section>
 </main>
 <footer>
   <div class="sarmal">
-    <a href="gizlilik.html">Gizlilik Politikası</a> · <a href="https://www.youtube.com/@klatraxlab">YouTube</a> · <a href="https://github.com/Klatrax17">GitHub</a><br>
-    Bu site çerez kullanmaz, izleyici veya analitik içermez.
+    <a href="gizlilik.html">Privacy Policy</a> · <a href="https://www.youtube.com/@klatraxlab">YouTube</a> · <a href="https://github.com/Klatrax17">GitHub</a><br>
+    This site uses no cookies, trackers or analytics.
   </div>
 </footer>
 <script>
 (function(){
   var ul=document.getElementById('liste');
-  function yok(){var li=document.createElement('li');li.className='soluk';li.textContent='Yakında.';ul.appendChild(li);}
+  function yok(){var li=document.createElement('li');li.className='soluk';li.textContent='Coming soon.';ul.appendChild(li);}
   fetch('projeler.json').then(function(r){return r.json();}).then(function(d){
     if(!Array.isArray(d)||!d.length){yok();return;}
     d.forEach(function(p){
